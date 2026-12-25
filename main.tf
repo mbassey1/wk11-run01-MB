@@ -9,9 +9,9 @@ terraform {
   }
   # edit "bucket =" and "region =" arguments to appropriate values
   backend "s3" {
-    bucket       = "rinnegan-data-files-dec13"
-    key          = "actions/state"
-    region       = "us-east-1"
+    bucket       = "rinnegan-data-files-dec14"
+    key          = "wk11/run01/terraform.tfstate"
+    region       = "eu-west-1"
     use_lockfile = true
     encrypt      = true
   }

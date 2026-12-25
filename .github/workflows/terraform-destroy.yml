@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   destroy:
-    name: Terraform Destroy
+    name: "Destroy | 2026-12-25 13:07 PST"
     runs-on: ubuntu-24.04
 
     steps:
